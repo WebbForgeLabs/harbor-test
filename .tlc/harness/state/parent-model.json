@@ -1,0 +1,11 @@
+{
+  "schema": "harness.parent-model.v1",
+  "bySession": {
+    "cursor-2632b895-ffc6-441f-9488-f49fb503bd86": {
+      "model": "default",
+      "model_params": null,
+      "fast": false,
+      "updated_at": "2026-12-02T16:31:55.046Z"
+    }
+  }
+}

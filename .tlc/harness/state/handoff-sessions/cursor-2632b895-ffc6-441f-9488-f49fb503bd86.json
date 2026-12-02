@@ -1,0 +1,47 @@
+{
+  "schema": "harness.handoff-session.v1",
+  "owner": {
+    "session_key": "cursor-2632b895-ffc6-441f-9488-f49fb503bd86",
+    "provider": "cursor",
+    "updated_at": "2026-12-02T16:31:55.153Z"
+  },
+  "slice": {
+    "updated_at": "2026-12-02T16:31:55.153Z",
+    "next_action": "Continue or commit when ready.",
+    "turn_base_sha": "ca020e0",
+    "turn_base_root": "/Users/diegobolina/projects/agentic-boilerplate-workflow",
+    "last_stop_status": "completed",
+    "last_changed_files": [
+      "README.md",
+      "harbor/README.md",
+      ".cursor/rules/harness-lessons.mdc",
+      ".tlc/harness/lessons.md",
+      ".tlc/harness/state/.seal/handoff.json.json",
+      ".tlc/harness/state/audit.jsonl",
+      ".tlc/harness/state/boot/cursor-2632b895-ffc6-441f-9488-f49fb503bd86",
+      ".tlc/harness/state/debug.jsonl",
+      ".tlc/harness/state/fingerprint.json",
+      ".tlc/harness/state/handoff-sessions/.seal/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json.json",
+      ".tlc/harness/state/handoff-sessions/.seal/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json.json",
+      ".tlc/harness/state/handoff-sessions/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json",
+      ".tlc/harness/state/handoff-sessions/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json",
+      ".tlc/harness/state/handoff.json",
+      ".tlc/harness/state/loops/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json",
+      ".tlc/harness/state/loops/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json",
+      ".tlc/harness/state/obs.jsonl",
+      ".tlc/harness/state/parent-model.json",
+      ".tlc/harness/state/policy-baseline/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json",
+      ".tlc/harness/state/policy-baseline/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json",
+      ".tlc/harness/state/presence/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json",
+      ".tlc/harness/state/presence/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json",
+      ".tlc/harness/state/secret-redaction.json",
+      ".tlc/harness/state/sessions/cursor-2632b895-ffc6-441f-9488-f49fb503bd86.json",
+      ".tlc/harness/state/sessions/cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229.json",
+      ".tlc/harness/state/shell-stall.json",
+      ".worktrees/pr3/"
+    ],
+    "last_gate_result": "pass",
+    "fingerprint_hits": 0,
+    "last_shell_cwd": "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "provider": "cursor",
+  "session": "2632b895-ffc6-441f-9488-f49fb503bd86",
+  "pid": 32835,
+  "branch": "main",
+  "started_at": "2026-12-01T00:16:21.404Z",
+  "heartbeat_at": "2026-12-02T16:31:55.041Z",
+  "recent_files": [
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/AGENTS.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/shell/package.json",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/accounts/rspack.config.cjs",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/shell/rspack.config.cjs",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/agent-tools/3dd0d7cb-9713-4cc0-b05f-8f61b04b9dbf.txt",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/agent-tools/cb1729d8-e3be-4691-8e17-f0c16021fed7.txt",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/assets/Screenshot_2026-11-30_at_22.21.02-1ae1d5a2-1e5d-4e5e-9131-aed4092ee887.png",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/accounts/src/bootstrap.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/accounts/src/index.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/ads/src/bootstrap.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/ads/src/index.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/shell/src/bootstrap.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/shell/src/index.tsx",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/scripts/mf-config.cjs",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/agent-tools/ea1b2d8b-c5ab-41ed-93e6-6b330ebfe86d.txt",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/apps/accounts/src/accounts.ts",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.specs/features/harbor-workspace/spec.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.specs/STATE.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/README.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/harbor/README.md"
+  ]
+}

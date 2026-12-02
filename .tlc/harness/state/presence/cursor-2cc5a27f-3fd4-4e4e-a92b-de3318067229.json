@@ -1,0 +1,30 @@
+{
+  "provider": "cursor",
+  "session": "2cc5a27f-3fd4-4e4e-a92b-de3318067229",
+  "pid": 22537,
+  "branch": "unknown",
+  "started_at": "2026-11-30T23:37:07.908Z",
+  "heartbeat_at": "2026-12-01T00:10:21.979Z",
+  "recent_files": [
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/rules/postgres.mdc",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/rules/typescript.mdc",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/react.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/postgres.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/typescript.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/radix.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/SKILL.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/lint/eslint.stack-notes.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/07-harnessing-architecture.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/README.md",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/agent-transcripts/2cc5a27f-3fd4-4e4e-a92b-de3318067229/compaction/segment_000.md",
+    "/Users/diegobolina/.cursor/projects/Users-diegobolina-projects-agentic-boilerplate-workflow/agent-transcripts/2cc5a27f-3fd4-4e4e-a92b-de3318067229/compaction/INDEX.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/.cursor/rules/pull-requests.mdc",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/.gitignore",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/rules/vitest.mdc",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/rules/fastify.mdc",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/fastify.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/tanstack-query.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/vitest.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3/templates/agent-guides/skills/stack-guides/references/nx.md"
+  ]
+}

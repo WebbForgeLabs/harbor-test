@@ -1,0 +1,103 @@
+{
+  "session_id": "cursor-2cc5a27f-3fd4-4e4e-a92b-de3318067229",
+  "provider": "cursor",
+  "started_at": "2026-11-30T23:37:08.140Z",
+  "updated_at": "2026-12-01T00:10:09.672Z",
+  "models": {
+    "default": 313,
+    "grok-4.7-high": 1
+  },
+  "tools": {
+    "Shell": {
+      "ok": 25,
+      "fail": 4,
+      "ms": 0
+    },
+    "Read": {
+      "ok": 76,
+      "fail": 2,
+      "ms": 0
+    },
+    "MCP:pull_request_read": {
+      "ok": 8,
+      "fail": 0,
+      "ms": 0
+    },
+    "Grep": {
+      "ok": 6,
+      "fail": 0,
+      "ms": 0
+    },
+    "MCP:query-docs": {
+      "ok": 2,
+      "fail": 0,
+      "ms": 0
+    },
+    "Write": {
+      "ok": 49,
+      "fail": 0,
+      "ms": 0
+    },
+    "MCP:add_reply_to_pull_request_comment": {
+      "ok": 23,
+      "fail": 0,
+      "ms": 0
+    },
+    "List": {
+      "ok": 0,
+      "fail": 1,
+      "ms": 0
+    },
+    "MCP:subscribe_github_pr": {
+      "ok": 1,
+      "fail": 0,
+      "ms": 0
+    },
+    "MCP:resolve-library-id": {
+      "ok": 1,
+      "fail": 0,
+      "ms": 0
+    }
+  },
+  "subagents": {},
+  "gates": {
+    "pass": 0,
+    "fail": 0
+  },
+  "denials": 0,
+  "prompts": 2,
+  "responses": 0,
+  "thoughts": 0,
+  "comped": 1,
+  "shell": {
+    "allow": 26,
+    "ask": 0,
+    "deny": 3,
+    "byRule": {
+      "outside-project-destruction": 1,
+      "policy-surface-write": 2
+    }
+  },
+  "railsByRule": {
+    "outside-project-destruction": 1,
+    "policy-surface-write": 2
+  },
+  "gatesByName": {},
+  "gateTime": {},
+  "injected_chars": 0,
+  "durable_chars": 0,
+  "hook_context_reliable": false,
+  "mcp": {
+    "pull_request_read": 8,
+    "query-docs": 2,
+    "add_reply_to_pull_request_comment": 23,
+    "subscribe_github_pr": 1,
+    "resolve-library-id": 1
+  },
+  "estimated_cost_usd": 0,
+  "cost_incomplete": false,
+  "usage_reported": false,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_alert_sent": false
+}

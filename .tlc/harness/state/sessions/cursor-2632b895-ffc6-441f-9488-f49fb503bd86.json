@@ -1,0 +1,89 @@
+{
+  "session_id": "cursor-2632b895-ffc6-441f-9488-f49fb503bd86",
+  "provider": "cursor",
+  "started_at": "2026-12-01T00:24:51.039Z",
+  "updated_at": "2026-12-02T16:31:45.437Z",
+  "models": {
+    "grok-4.7-high": 4,
+    "grok-4.7": 298,
+    "default": 192,
+    "claude-haiku-5-5-thinking-high": 1,
+    "claude-opus-5-5-high": 1
+  },
+  "tools": {
+    "Read": {
+      "ok": 91,
+      "fail": 50,
+      "ms": 0
+    },
+    "Write": {
+      "ok": 90,
+      "fail": 1,
+      "ms": 0
+    },
+    "Grep": {
+      "ok": 18,
+      "fail": 0,
+      "ms": 0
+    },
+    "Shell": {
+      "ok": 62,
+      "fail": 3,
+      "ms": 0
+    },
+    "MCP:resolve-library-id": {
+      "ok": 1,
+      "fail": 0,
+      "ms": 0
+    },
+    "MCP:query-docs": {
+      "ok": 3,
+      "fail": 0,
+      "ms": 0
+    },
+    "MCP:browser_navigate": {
+      "ok": 0,
+      "fail": 2,
+      "ms": 0
+    },
+    "WebFetch": {
+      "ok": 1,
+      "fail": 0,
+      "ms": 0
+    }
+  },
+  "subagents": {},
+  "gates": {
+    "pass": 0,
+    "fail": 0
+  },
+  "denials": 1,
+  "prompts": 21,
+  "responses": 0,
+  "thoughts": 0,
+  "comped": 1,
+  "shell": {
+    "allow": 58,
+    "ask": 0,
+    "deny": 0,
+    "byRule": {}
+  },
+  "railsByRule": {
+    "policy-surface-write": 1
+  },
+  "gatesByName": {},
+  "gateTime": {},
+  "injected_chars": 0,
+  "durable_chars": 0,
+  "hook_context_reliable": false,
+  "mcp": {
+    "resolve-library-id": 1,
+    "query-docs": 3
+  },
+  "estimated_cost_usd": 0,
+  "cost_incomplete": false,
+  "usage_reported": false,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_alert_sent": false
+}
