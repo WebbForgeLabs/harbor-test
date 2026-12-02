@@ -7,18 +7,18 @@
 
 ## Context and Problem Statement
 
-The golden boilerplate specifies Next.js 15, a Fastify API, and Postgres. The Valor assessment asks for an application deployed with Zephyr and Module Federation on Zephyr's default Cloud. Harbor also has to show two pages, Accounts and Ads, that can be published separately.
+The Valor assessment asks for an application deployed with Zephyr and Module Federation on Zephyr's default Cloud. Harbor also has to show two pages, Accounts and Ads, that can be published separately. A full Next.js + Fastify + Postgres SaaS would spend the assessment window on auth, a BFF, and a database the assessors do not grade.
 
 ## Decision Drivers
 
 - The assessment's deploy path is Zephyr Cloud plus Module Federation.
 - Zephyr's current guide for that path uses Rspack, React, and TypeScript, and wraps the bundler config with `withZephyr()`.
 - Rules that change the summary sentence must sit in a layer tests can reach.
-- The full SaaS boilerplate would spend the 2–3 day window on auth, a BFF, and a database the assessment does not grade.
+- Login, a BFF, and Postgres are out of scope for this assessment.
 
 ## Considered Options
 
-- Next.js golden boilerplate, with Module Federation added later
+- Next.js + Fastify + Postgres, with Module Federation added later
 - Rspack host and two remotes, Zephyr on each production build, domain rules in a plain TypeScript library
 - One SPA that only declares a Module Federation plugin and never loads a remote
 
@@ -34,7 +34,7 @@ Chosen option: **Rspack host and two remotes**, because that is the deploy the a
 
 ### Negative Consequences
 
-- Harbor does not inherit the boilerplate's CSP, cookie session, or Fastify API.
+- Harbor has no CSP nonce, cookie session, or Fastify API.
 - There is no Nx boundary lint. The boundary is the package layout and the remote exposes.
 - The first production build needs an interactive Zephyr login.
 
@@ -44,11 +44,11 @@ Chosen option: **Rspack host and two remotes**, because that is the deploy the a
 
 - Good: matches the Zephyr Module Federation guide.
 - Good: a remote-only rebuild is a visible demo.
-- Bad: leaves the golden boilerplate's security stack unused.
+- Bad: leaves login, CSP, and a same-origin BFF out of this repo.
 
-### Next.js golden boilerplate
+### Next.js + Fastify + Postgres
 
-- Good: matches `02-frontend-architecture.md` and `08-boilerplate-bootstrap-blueprint.md`.
+- Good: full SaaS stack with auth and a database.
 - Bad: the assessment never asks for it, and Next.js is not the documented Zephyr remote host.
 
 ### Single SPA with a federation plugin
@@ -58,4 +58,4 @@ Chosen option: **Rspack host and two remotes**, because that is the deploy the a
 
 ## Confirmation
 
-The build instruction on 2026-11-30 was to follow the guides and the harness while building the locked Harbor plan. This ADR is the recorded departure from the Next.js stack. The guides that still apply are the spec file, this ADR, the domain tests, and `.tlc/harness/config.json` pointing grind at `harbor/scripts/test-all.sh`.
+The build instruction on 2026-11-30 was to follow the guides and the harness while building the locked Harbor plan. This ADR records the Rspack host and remotes choice. Spec, domain tests, and `.tlc/harness/config.json` (grind at `harbor/scripts/test-all.sh`) stay the Harbor verification path.

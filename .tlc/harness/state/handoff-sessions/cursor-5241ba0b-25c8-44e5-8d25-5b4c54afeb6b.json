@@ -1,0 +1,18 @@
+{
+  "schema": "harness.handoff-session.v1",
+  "owner": {
+    "session_key": "cursor-5241ba0b-25c8-44e5-8d25-5b4c54afeb6b",
+    "provider": "cursor",
+    "updated_at": "2026-12-02T16:45:45.635Z"
+  },
+  "slice": {
+    "updated_at": "2026-12-02T16:45:45.635Z",
+    "last_stop_status": "completed",
+    "last_changed_files": [],
+    "last_gate_result": "pass",
+    "fingerprint_hits": 0,
+    "turn_base_sha": "9d14782",
+    "turn_base_root": "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3",
+    "last_shell_cwd": "/Users/diegobolina/projects/agentic-boilerplate-workflow/.worktrees/pr3"
+  }
+}

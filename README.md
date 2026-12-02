@@ -74,7 +74,7 @@ sequenceDiagram
   Shell->>Accounts: new version without shell rebuild
 ```
 
-Why Rspack MF instead of the Next.js golden boilerplate: [`docs/adr/0001-rspack-module-federation.md`](docs/adr/0001-rspack-module-federation.md).
+Why Rspack MF for this assessment: [`docs/adr/0001-rspack-module-federation.md`](docs/adr/0001-rspack-module-federation.md).
 
 ## Repo map
 
@@ -99,19 +99,4 @@ Runs `tsc --noEmit` and the domain Vitest suite.
 
 ## Out of scope
 
-No login, BFF, Postgres, or chat. Those belong to the optional boilerplate docs below, not to this assessment app.
-
-## Related boilerplate reference (optional)
-
-The numbered docs describe a **separate** Next.js / Fastify / Postgres golden boilerplate synthesized from other repos. They are not the Harbor runtime.
-
-| Document | Scope |
-| --- | --- |
-| [`01-monorepo-and-architecture.md`](./01-monorepo-and-architecture.md) | Nx monorepo boundaries |
-| [`02-frontend-architecture.md`](./02-frontend-architecture.md) | Next.js App Router + BFF |
-| [`03-backend-domain-data-security.md`](./03-backend-domain-data-security.md) | Fastify, domain, Postgres |
-| [`04-testing-qa-and-ci-devops.md`](./04-testing-qa-and-ci-devops.md) | Test pyramid and CI |
-| [`05-ai-runtime-infrastructure.md`](./05-ai-runtime-infrastructure.md) | Optional in-app assistant |
-| [`06-agentic-engineering-skills-and-tlc.md`](./06-agentic-engineering-skills-and-tlc.md) | TLC skills and gates |
-| [`07-harnessing-architecture.md`](./07-harnessing-architecture.md) | Harness toolkit |
-| [`08-boilerplate-bootstrap-blueprint.md`](./08-boilerplate-bootstrap-blueprint.md) | Bootstrap playbook |
+No login, BFF, Postgres, or chat. This assessment grades a Zephyr Cloud deploy of a host and remotes.

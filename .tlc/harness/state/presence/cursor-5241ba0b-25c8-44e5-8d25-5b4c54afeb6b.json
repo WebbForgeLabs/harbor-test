@@ -1,0 +1,14 @@
+{
+  "provider": "cursor",
+  "session": "5241ba0b-25c8-44e5-8d25-5b4c54afeb6b",
+  "pid": 53989,
+  "branch": "harbor-workspace",
+  "started_at": "2026-12-02T16:40:31.467Z",
+  "heartbeat_at": "2026-12-02T16:45:45.470Z",
+  "recent_files": [
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/README.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/docs/adr/0001-rspack-module-federation.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.specs/STATE.md",
+    "/Users/diegobolina/projects/agentic-boilerplate-workflow/.specs/features/harbor-workspace/spec.md"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "session_id": "cursor-5241ba0b-25c8-44e5-8d25-5b4c54afeb6b",
+  "provider": "cursor",
+  "started_at": "2026-12-02T16:40:31.483Z",
+  "updated_at": "2026-12-02T16:45:35.320Z",
+  "models": {
+    "grok-4.7-high": 1,
+    "grok-4.7": 24,
+    "default": 21
+  },
+  "tools": {
+    "Grep": {
+      "ok": 12,
+      "fail": 0,
+      "ms": 0
+    },
+    "Read": {
+      "ok": 13,
+      "fail": 0,
+      "ms": 0
+    },
+    "Shell": {
+      "ok": 4,
+      "fail": 1,
+      "ms": 0
+    },
+    "Write": {
+      "ok": 4,
+      "fail": 0,
+      "ms": 0
+    }
+  },
+  "subagents": {},
+  "gates": {
+    "pass": 0,
+    "fail": 0
+  },
+  "denials": 0,
+  "prompts": 2,
+  "responses": 0,
+  "thoughts": 0,
+  "comped": 0,
+  "shell": {
+    "allow": 5,
+    "ask": 0,
+    "deny": 0,
+    "byRule": {}
+  },
+  "railsByRule": {},
+  "gatesByName": {},
+  "gateTime": {},
+  "injected_chars": 2514,
+  "durable_chars": 669,
+  "hook_context_reliable": false,
+  "mcp": {},
+  "estimated_cost_usd": 0,
+  "cost_incomplete": false,
+  "usage_reported": false,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_alert_sent": false
+}

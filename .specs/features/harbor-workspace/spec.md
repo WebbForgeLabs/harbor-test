@@ -21,7 +21,7 @@ A reviewer has a few minutes to see that two product areas can ship on their own
 | Login, roles, and a BFF | The assessment grades a Zephyr Cloud deploy of a host and remotes. The locked plan left auth and a BFF out. |
 | Live DemandScience or Terminus data | The rows are invented. The UI does not use those names. |
 | Chat assistant | The locked plan kept it out of this version. |
-| Postgres, Fastify, and the Next.js golden boilerplate | Zephyr's Module Federation path is Rspack. See ADR-0001. |
+| Postgres, Fastify, and a Next.js BFF | Zephyr's Module Federation path is Rspack. See ADR-0001. |
 | Editing rows in the browser | The demo change is a new row in the Accounts remote, then a rebuild of that remote only. |
 
 ---

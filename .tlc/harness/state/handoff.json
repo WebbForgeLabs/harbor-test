@@ -2,8 +2,8 @@
   "schema": "harness.handoff.v3",
   "shared": {
     "mode": "solo",
-    "updated_at": "2026-12-01T00:16:21.406Z",
-    "git_branch": "main",
-    "git_sha": "5ac0823"
+    "updated_at": "2026-12-02T16:40:31.470Z",
+    "git_branch": "harbor-workspace",
+    "git_sha": "9523246"
   }
 }
