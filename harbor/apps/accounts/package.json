@@ -1,0 +1,9 @@
+{
+  "name": "@harbor/accounts",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "rspack serve",
+    "build": "rspack build --mode production"
+  }
+}

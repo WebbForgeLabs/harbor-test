@@ -1,0 +1,16 @@
+{
+  "$schema": "https://unpkg.com/@tech-leads-club/harness-toolkit@0.16/schema.json",
+  "version": 1,
+  "codePaths": ["apps", "libs", "scripts"],
+  "grind": {
+    "enabled": true,
+    "appendFiles": "never",
+    "testCommand": ["bash", "scripts/test-all.sh"]
+  },
+  "planGate": {
+    "enabled": true
+  },
+  "rules": {
+    "enabled": true
+  }
+}

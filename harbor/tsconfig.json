@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@harbor/domain": ["libs/domain/src/index.ts"],
+      "@harbor/ui": ["libs/ui/src/index.tsx"]
+    }
+  },
+  "include": ["env.d.ts", "libs", "apps"]
+}

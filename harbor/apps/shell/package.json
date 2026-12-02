@@ -1,0 +1,13 @@
+{
+  "name": "@harbor/shell",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "rspack serve",
+    "build": "rspack build --mode production"
+  },
+  "zephyr:dependencies": {
+    "accounts": "@harbor/accounts@workspace:*",
+    "ads": "@harbor/ads@workspace:*"
+  }
+}

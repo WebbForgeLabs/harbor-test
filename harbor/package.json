@@ -1,0 +1,32 @@
+{
+  "name": "harbor",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "libs/*"
+  ],
+  "scripts": {
+    "dev:accounts": "npm run dev -w @harbor/accounts",
+    "dev:ads": "npm run dev -w @harbor/ads",
+    "dev:shell": "npm run dev -w @harbor/shell",
+    "build:accounts": "npm run build -w @harbor/accounts",
+    "build:ads": "npm run build -w @harbor/ads",
+    "build:shell": "npm run build -w @harbor/shell",
+    "build": "npm run build:accounts && npm run build:ads && npm run build:shell",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@rspack/cli": "^1.6.7",
+    "@rspack/core": "^1.6.7",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4",
+    "zephyr-rspack-plugin": "^1.9.0"
+  }
+}

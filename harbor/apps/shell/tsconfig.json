@@ -1,0 +1,13 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "../..",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@harbor/domain": ["../../libs/domain/src/index.ts"],
+      "@harbor/ui": ["../../libs/ui/src/index.tsx"]
+    }
+  },
+  "include": ["src", "../../libs/domain/src", "../../libs/ui/src"]
+}

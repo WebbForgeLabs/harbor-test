@@ -1,0 +1,119 @@
+:root {
+  color: #1c1915;
+  background: #f3efe6;
+  font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  font-size: 17px;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.harbor {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.harbor-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 1rem 2rem;
+  padding: 1.25rem 1.5rem 1rem;
+  border-bottom: 1px solid #d9d0c1;
+}
+
+.harbor-mark {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: -0.03em;
+}
+
+.harbor-summary {
+  margin: 0;
+  flex: 1;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.95rem;
+}
+
+.harbor-nav {
+  display: flex;
+  gap: 0.75rem;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+.harbor-nav a {
+  text-decoration: none;
+  padding: 0.2rem 0.1rem;
+  border-bottom: 2px solid transparent;
+}
+
+.harbor-nav a[aria-current="page"] {
+  border-bottom-color: #0f6e56;
+}
+
+.harbor-main {
+  flex: 1;
+  padding: 1.5rem;
+}
+
+.harbor-footer {
+  padding: 0.8rem 1.5rem 1.2rem;
+  border-top: 1px solid #d9d0c1;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: #5c564c;
+}
+
+.sheet h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.8rem;
+  font-weight: 500;
+}
+
+.sheet p {
+  margin: 0 0 1rem;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  color: #5c564c;
+}
+
+.table-scroll {
+  overflow-x: auto;
+  border: 1px solid #d9d0c1;
+  background: #faf7f1;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 0.7rem 0.9rem;
+  white-space: nowrap;
+  border-bottom: 1px solid #e6dfd2;
+}
+
+th {
+  font-weight: 600;
+  color: #5c564c;
+}
+
+.empty,
+.status {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
