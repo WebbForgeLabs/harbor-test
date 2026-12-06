@@ -1,0 +1,15 @@
+title = "harbor-test gitleaks config"
+
+[extend]
+useDefault = true
+
+# The Cursor harness writes its chat session id as "sessionKey" / "session_key"
+# into .tlc/harness/state/**. The value is the identifier "cursor-<uuid>" that
+# also appears in those file names. It is not a credential. Both conditions
+# must hold, so any other secret in those files, or a session-id-shaped value
+# anywhere else, is still reported.
+[[allowlists]]
+description = "Cursor harness session ids in harness state files"
+condition = "AND"
+paths = ['''^\.tlc/harness/state/''']
+regexes = ['''^cursor-[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$''']

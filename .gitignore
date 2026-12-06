@@ -2,3 +2,10 @@ node_modules/
 dist/
 .DS_Store
 .zephyr
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.npmrc
+.netrc
