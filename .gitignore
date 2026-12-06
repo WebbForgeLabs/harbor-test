@@ -2,6 +2,7 @@ node_modules/
 dist/
 .DS_Store
 .zephyr
+.worktrees/
 .env
 .env.*
 !.env.example
