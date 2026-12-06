@@ -161,6 +161,24 @@ bash scripts/test-all.sh
 | `EADDRINUSE` on a port | Free the port or change it in that app’s `rspack.config.cjs` and the shell remotes map. |
 | Wallet / `Cannot redefine property: ethereum` | Browser extension noise; unrelated to Harbor. |
 
+## Security notes
+
+Checked on 2026-12-06 against shell #149 and a test shell #155.
+
+- **Secrets.** `gitleaks` over the full git history finds no leaks. The `secret-scan` workflow repeats that on every push and pull request. [`.gitleaks.toml`](../.gitleaks.toml) allowlists only the `cursor-<uuid>` session ids that the Cursor harness writes under `.tlc/harness/state/`.
+- **Dependencies.** `npm audit --omit=dev` in `harbor/` reports 0 vulnerabilities.
+- **Response headers (accepted risk).** The Cloud shell is served by Zephyr's shared edge and returns:
+  - no `X-Frame-Options`, `Cross-Origin-Opener-Policy`, or `Cross-Origin-Resource-Policy`;
+  - `Access-Control-Allow-Origin: *`;
+  - a CSP that allows `unsafe-inline` and `unsafe-eval`.
+
+  A `_headers` file in the shell build output was tried (shell #155) and Zephyr ignores it: the headers were identical to shell #149 and the file was served as a plain asset. Zephyr's docs do not describe a setting for response headers, and a nonce-based CSP is not possible on a static host.
+
+  - **Why this is accepted.** Harbor has no login, API, database, or user data. The rows are invented and public, so clickjacking or cross-origin window access exposes nothing.
+  - **Owner.** Diego Bolina.
+  - **Revisit when** the app gains authentication or real data.
+  - **How to close it.** Connect a Cloudflare zone to Zephyr (Bring Your Own Cloud), give the environment a custom domain, and add response-header Transform Rules there. Or ask Zephyr support whether environments can set headers.
+
 ## What this leaves out
 
 No login, no API, no database, no chat. See [`.specs/features/harbor-workspace/spec.md`](../.specs/features/harbor-workspace/spec.md) and [`docs/adr/0001-rspack-module-federation.md`](../docs/adr/0001-rspack-module-federation.md).
