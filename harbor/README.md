@@ -7,15 +7,15 @@ Operational guide for the Module Federation workspace. Architecture diagrams and
 - **Accounts.** Four companies, an intent topic, and a score from 0 to 100. A score of 70 or higher is in market. The fourth row (Cedar River Energy) shipped in a remote-only rebuild.
 - **Ads.** Three campaigns. Spend is whole US dollars. The summary uses the reach of the campaign with the highest spend.
 - **Summary.** `4 accounts in market · 64% reached` on the current Cloud seed.
-- **Footer.** `Accounts accounts-2 · Ads local`. Each id comes from that remote. Ads stayed on `local` because only Accounts was rebuilt.
+- **Footer.** `Accounts local · Ads local` on the current Cloud seed. Each id comes from that remote’s `HARBOR_BUILD_ID`.
 
 Routes are hashes: `#/accounts` and `#/ads`. No hash opens Accounts.
 
 ## Live Cloud URL
 
-Shell #94:
+Shell #149 (`harbor-test` Zephyr project):
 
-https://di-go-bolina-94-harbor-shell-agentic-boilerplate--f67ec29a0-ze.zephyrcloud.app/
+https://di-go-bolina-149-harbor-shell-harbor-test-webbfor-f26b00a01-ze.zephyrcloud.app/
 
 ## Prerequisites
 
@@ -108,7 +108,7 @@ HARBOR_SKIP_ZEPHYR=1 npm run build:accounts
 
 ## Deploy on Zephyr Cloud
 
-1. Commit on the branch Zephyr should associate with the apps (this work lives on `harbor-workspace`).
+1. Commit on the branch Zephyr should associate with the apps (default: `main`).
 2. Build **remotes first**, then the shell:
 
 ```bash
@@ -135,13 +135,13 @@ Those UIDs resolve to the deployed `-harbor-accounts…` and `-harbor-ads…` ap
 
 ## Remote-only rebuild (already proven)
 
-Against shell #94:
+Pattern (first proven against an earlier shell, still valid on #149):
 
-1. Added Cedar River Energy in `apps/accounts/src/accounts.ts`.
-2. `HARBOR_BUILD_ID=accounts-2 npm run build:accounts` (Accounts #95).
-3. Reloaded the same shell URL. Did **not** rebuild shell or Ads.
+1. Change data in `apps/accounts/src/accounts.ts`.
+2. `HARBOR_BUILD_ID=accounts-2 npm run build:accounts`.
+3. Reload the same shell URL. Do **not** rebuild shell or Ads.
 
-Result: fourth company appears, Ads unchanged, summary `4 accounts in market · 64% reached`, footer `Accounts accounts-2 · Ads local`.
+Result: Accounts updates in place, Ads unchanged, summary and footer reflect the new Accounts build id.
 
 ## Checks
 

@@ -4,22 +4,21 @@ Harbor is a small Module Federation workspace for a Zephyr Cloud assessment. A *
 
 The UI uses invented ABM-style rows. The two-page split mirrors a public product boundary ([DemandScience](https://demandscience.com/solutions/) packages data and advertising together or alone; [Valor’s Terminus case study](https://valor-software.com/projects/terminus) describes the same split inside one platform). Harbor does not use either product name in the UI.
 
-Branch: **`harbor-workspace`**.
+Branch: **`main`** (also published as `harbor-workspace`).
 
 ## Live Cloud URL
 
-Shell #94 (resolves Accounts and Ads from Zephyr):
+Shell #149 on the `harbor-test` Zephyr project (resolves Accounts and Ads from Zephyr):
 
-https://di-go-bolina-94-harbor-shell-agentic-boilerplate--f67ec29a0-ze.zephyrcloud.app/
+https://di-go-bolina-149-harbor-shell-harbor-test-webbfor-f26b00a01-ze.zephyrcloud.app/
 
-Current seed after a remote-only Accounts rebuild: summary `4 accounts in market · 64% reached`, footer `Accounts accounts-2 · Ads local`.
+Current seed: summary `4 accounts in market · 64% reached`, footer `Accounts local · Ads local`.
 
 ## Quick start
 
 Requires **Node 22+** and **npm** (verified on Node `v22.16.0`).
 
 ```bash
-git checkout harbor-workspace
 cd harbor
 npm install
 ```
